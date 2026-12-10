@@ -16,8 +16,8 @@
     />
     <project
         title="Matomo Integration"
-        release="3.0.3"
-        version="3.0"
+        release="3.1.0-dev"
+        version="3.1"
         copyright="since 2021 by Chris Müller"
     />
     <inventory id="ext_matomo_widgets" url="https://docs.typo3.org/p/brotkrueml/typo3-matomo-widgets/main/en-us/"/>

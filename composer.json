@@ -63,14 +63,14 @@
 	},
 	"extra": {
 		"branch-alias": {
-			"dev-main": "3.0.x-dev"
+			"dev-main": "3.1.x-dev"
 		},
 		"typo3/cms": {
 			"Package": {
 				"providesPackages": {}
 			},
 			"extension-key": "matomo_integration",
-			"version": "3.0.3",
+			"version": "3.1.0-dev",
 			"web-dir": ".Build/web"
 		}
 	}
