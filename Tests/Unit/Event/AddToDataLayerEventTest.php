@@ -25,6 +25,7 @@ final class AddToDataLayerEventTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private AddToDataLayerEvent $subject;
 
     protected function setUp(): void

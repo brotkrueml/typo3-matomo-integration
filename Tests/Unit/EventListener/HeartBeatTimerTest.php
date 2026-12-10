@@ -27,6 +27,7 @@ final class HeartBeatTimerTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private HeartBeatTimer $subject;
 
     protected function setUp(): void

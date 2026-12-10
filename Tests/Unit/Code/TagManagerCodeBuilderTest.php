@@ -27,6 +27,7 @@ final class TagManagerCodeBuilderTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private TagManagerCodeBuilder $subject;
 
     protected function setUp(): void

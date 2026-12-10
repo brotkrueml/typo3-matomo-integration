@@ -33,12 +33,19 @@ use TYPO3\CMS\Core\Site\Entity\Site;
 final class TrackingCodeInjectorTest extends TestCase
 {
     private Stub&Site $siteStub;
+
     private Stub&ServerRequestInterface $requestStub;
+
     private Stub&JavaScriptTrackingCodeBuilder $javaScriptTrackingCodeBuilderStub;
+
     private Stub&NoScriptTrackingCodeBuilder $noScriptTrackingCodeBuilderStub;
+
     private Stub&TagManagerCodeBuilder $tagManagerCodeBuilderStub;
+
     private MockObject&PageRenderer $pageRendererMock;
+
     private Stub&ScriptTagBuilder $scriptTagBuilderStub;
+
     private ScriptTagBuilder $scriptTagBuilder;
 
     protected function setUp(): void

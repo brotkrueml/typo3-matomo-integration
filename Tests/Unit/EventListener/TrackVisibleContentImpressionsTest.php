@@ -27,6 +27,7 @@ final class TrackVisibleContentImpressionsTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private TrackVisibleContentImpressions $subject;
 
     protected function setUp(): void

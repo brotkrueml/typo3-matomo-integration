@@ -23,6 +23,7 @@ use Psr\Http\Message\ServerRequestInterface;
 final class ModifySiteConfigurationEventTest extends TestCase
 {
     private ServerRequestInterface&Stub $requestDummy;
+
     private ModifySiteConfigurationEvent $subject;
 
     protected function setUp(): void

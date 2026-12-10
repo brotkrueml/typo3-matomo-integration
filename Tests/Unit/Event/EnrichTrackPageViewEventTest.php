@@ -25,6 +25,7 @@ final class EnrichTrackPageViewEventTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private EnrichTrackPageViewEvent $subject;
 
     protected function setUp(): void

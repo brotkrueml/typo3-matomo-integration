@@ -25,7 +25,9 @@ use Psr\Http\Message\ServerRequestInterface;
 final class AbstractTrackPageViewEventTest extends TestCase
 {
     private Configuration $configuration;
+
     private Stub&ServerRequestInterface $requestStub;
+
     private AbstractTrackPageViewEvent $subject;
 
     protected function setUp(): void

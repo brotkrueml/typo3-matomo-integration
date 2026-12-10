@@ -27,6 +27,7 @@ final class FileTrackingTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private FileTracking $subject;
 
     protected function setUp(): void

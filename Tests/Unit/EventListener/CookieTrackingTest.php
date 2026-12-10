@@ -27,6 +27,7 @@ final class CookieTrackingTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private CookieTracking $subject;
 
     protected function setUp(): void

@@ -32,10 +32,12 @@ final class JavaScriptTrackingCodeBuilderTest extends TestCase
      * @var Stub&EventDispatcherInterface
      */
     private Stub $eventDispatcherStub;
+
     /**
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private JavaScriptTrackingCodeBuilder $subject;
 
     protected function setUp(): void

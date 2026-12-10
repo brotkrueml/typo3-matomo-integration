@@ -17,6 +17,7 @@ use Psr\Http\Message\ServerRequestInterface;
 final class EnrichTrackPageViewEvent
 {
     private string $pageTitle = '';
+
     /**
      * @var list<CustomDimension>
      */

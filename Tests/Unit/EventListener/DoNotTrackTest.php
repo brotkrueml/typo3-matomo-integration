@@ -27,6 +27,7 @@ final class DoNotTrackTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private DoNotTrack $subject;
 
     protected function setUp(): void

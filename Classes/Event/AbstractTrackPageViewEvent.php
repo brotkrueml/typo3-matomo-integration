@@ -25,6 +25,7 @@ abstract class AbstractTrackPageViewEvent
      * @var list<JavaScriptCode>
      */
     private array $javaScriptCodes = [];
+
     /**
      * @var list<MatomoMethodCall>
      */

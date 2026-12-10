@@ -24,11 +24,14 @@ use Psr\Http\Message\ServerRequestInterface;
 class TagManagerCodeBuilder
 {
     private ServerRequestInterface $request;
+
     private Configuration $configuration;
+
     /**
      * @var JavaScriptCode[]
      */
     private array $codeParts = [];
+
     /**
      * @var DataLayerVariable[]
      */

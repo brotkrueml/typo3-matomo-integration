@@ -24,6 +24,7 @@ final readonly class MatomoMethodCall implements \Stringable
     private const METHOD_NAME_REGEX = '/^[a-z]+$/i';
 
     private string $methodName;
+
     /**
      * @var list<array|bool|int|string|JavaScriptCode>
      */

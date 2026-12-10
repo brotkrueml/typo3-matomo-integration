@@ -27,6 +27,7 @@ final class DisableCampaignParametersTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private DisableCampaignParameters $subject;
 
     protected function setUp(): void

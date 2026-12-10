@@ -27,6 +27,7 @@ final class LinkTrackingTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private LinkTracking $subject;
 
     protected function setUp(): void

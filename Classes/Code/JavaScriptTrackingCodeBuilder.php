@@ -26,7 +26,9 @@ use Psr\Http\Message\ServerRequestInterface;
 class JavaScriptTrackingCodeBuilder
 {
     private ServerRequestInterface $request;
+
     private Configuration $configuration;
+
     /**
      * @var list<JavaScriptCode|MatomoMethodCall>
      */

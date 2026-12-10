@@ -17,8 +17,11 @@ use Psr\Http\Message\ServerRequestInterface;
 final class TrackSiteSearchEvent
 {
     private string $keyword = '';
+
     private string|false $category = false;
+
     private int|false $searchCount = false;
+
     /**
      * @var list<CustomDimension>
      */

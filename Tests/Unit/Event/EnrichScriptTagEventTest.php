@@ -115,7 +115,7 @@ final class EnrichScriptTagEventTest extends TestCase
             'code' => 1644869542,
         ];
         yield 'Attribute name should not contains a single quote' => [
-            'name' => '\'',
+            'name' => "'",
             'value' => '42',
             'code' => 1644869542,
         ];

@@ -27,6 +27,7 @@ final class DisableBrowserFeatureDetectionTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private DisableBrowserFeatureDetection $subject;
 
     protected function setUp(): void

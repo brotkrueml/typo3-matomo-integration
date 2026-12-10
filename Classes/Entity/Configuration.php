@@ -23,27 +23,46 @@ final class Configuration
     private const SITE_CONFIGURATION_PREFIX = 'matomoIntegration';
 
     public string $url = '';
+
     public int $siteId = 0;
+
     public bool $noScript = false;
+
     public bool $cookieTracking = false;
+
     public bool $disableBrowserFeatureDetection = false;
+
     public bool $disableCampaignParameters = false;
+
     public bool $doNotTrack = false;
+
     public string $errorPagesTemplate = '';
+
     public bool $fileTracking = false;
+
     public bool $heartBeatTimer = false;
+
     public bool $linkTracking = false;
+
     public bool $performanceTracking = false;
+
     public bool $requireConsent = false;
+
     public bool $requireCookieConsent = false;
+
     public bool $trackAllContentImpressions = false;
+
     public bool $trackErrorPages = false;
+
     public bool $trackJavaScriptErrors = false;
+
     public bool $trackVisibleContentImpressions = false;
+
     /**
      * @var list<string>
      */
     public array $tagManagerContainerIds = [];
+
     public bool $tagManagerDebugMode = false;
 
     private function __construct() {}

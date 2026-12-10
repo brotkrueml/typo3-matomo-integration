@@ -26,6 +26,7 @@ final class TrackSiteSearchEventTest extends TestCase
      * @var Stub&ServerRequestInterface
      */
     private Stub $requestStub;
+
     private TrackSiteSearchEvent $subject;
 
     protected function setUp(): void
