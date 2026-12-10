@@ -11,6 +11,12 @@ and this project adheres to `Semantic Versioning <https://semver.org/spec/v2.0.0
 `Unreleased <https://github.com/brotkrueml/typo3-matomo-integration/compare/v3.0.3...HEAD>`_
 ------------------------------------------------------------------------------------------------
 
+Added
+^^^^^
+
+
+* Compatibility with Matomo 6
+
 `3.0.3 <https://github.com/brotkrueml/typo3-matomo-integration/compare/v3.0.2...v3.0.3>`_ - 2026-09-22
 ----------------------------------------------------------------------------------------------------------
 
