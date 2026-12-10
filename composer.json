@@ -70,7 +70,7 @@
 				"providesPackages": {}
 			},
 			"extension-key": "matomo_integration",
-			"version": "3.1.0-dev",
+			"version": "3.1.0",
 			"web-dir": ".Build/web"
 		}
 	}
